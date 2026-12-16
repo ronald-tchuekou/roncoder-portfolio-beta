@@ -11,7 +11,7 @@ export async function ProfileSection() {
             <Image
                priority
                fetchPriority='high'
-               src='/profile_3.webp'
+               src='/profile_4.webp'
                alt={t('hero.image_alt')}
                width={960}
                height={960}

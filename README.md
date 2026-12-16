@@ -3,7 +3,7 @@
 A modern, multilingual portfolio website built with Next.js 16, React 19, and TypeScript. Features a clean, responsive
 design with internationalization support for English and French languages.
 
-![Portfolio Preview](public/profile_3.webp)
+![Portfolio Preview](public/profile_4.webp)
 
 ## 🚀 Features
 
