@@ -41,7 +41,7 @@ export function PersonJsonLd({ locale }: { locale: LocaleType }) {
       name: 'Ronald Tchuekou',
       jobTitle: JOB_TITLE[locale],
       url: env.NEXT_PUBLIC_SITE_URL,
-      image: `${env.NEXT_PUBLIC_SITE_URL}/profile_3.webp`,
+      image: `${env.NEXT_PUBLIC_SITE_URL}/profile_4.webp`,
       email: 'mailto:ronaldtchuekou@gmail.com',
       telephone: '+237658172868',
       address: {
